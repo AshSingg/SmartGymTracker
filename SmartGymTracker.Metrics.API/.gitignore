@@ -1,0 +1,21 @@
+# Build / binary files
+*.exe
+*.dll
+*.obj
+*.o
+*.out
+*.pdb
+
+# Visual Studio files
+*.suo
+*.user
+*.userosscache
+*.vcxproj.user
+*.VC.db
+
+# VS Code settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
